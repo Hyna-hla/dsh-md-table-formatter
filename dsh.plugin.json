@@ -1,0 +1,9 @@
+{
+  "name": "dsh-md-table-formatter",
+  "description": "Align markdown tables in assistant replies; /clear-history empties the model-visible conversation",
+  "version": "1.0.0",
+  "entry": {
+    "name": "dsh-md-table-formatter",
+    "inject": []
+  }
+}

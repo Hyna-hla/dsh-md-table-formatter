@@ -1,0 +1,5 @@
+# dsh-md-table-formatter bundle patch: mount the host plugin under its package
+# name, resolved through the profile's node_modules.
+- insert:
+    - id: dsh-md-table-formatter
+      name: dsh-md-table-formatter
